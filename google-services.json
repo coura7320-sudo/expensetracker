@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "546932081044",
+    "project_id": "expensetracker-f7b2d",
+    "storage_bucket": "expensetracker-f7b2d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:546932081044:android:15039593c66c0c00cccf81",
+        "android_client_info": {
+          "package_name": "com.daust.expensetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeYvjqFcn2xYsORf8tvfgQYJezEWhkmJs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
