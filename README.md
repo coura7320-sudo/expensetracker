@@ -220,3 +220,4 @@ EXPO_PUBLIC_EAS_PROJECT_ID=your-eas-project-uuid
 3. Sign in with User A on Phone 1 and User B on Phone 2 (check the **Profile** tab to confirm `"Registered for remote push notifications"` appears with an `ExponentPushToken[...]`).
 4. On Phone 1, create a group and add User B by email, or add a group expense split with User B.
 5. Phone 2 receives a remote push notification from Expo Push Service via the Supabase `send-push` Edge Function.
+# expensetracker
